@@ -77,7 +77,6 @@
     "tools": [
       "AutoDesk Fusion",
       "VS Code",
-      "VS Studio",
       "Node-RED",
       "Firebase",
       "Blynk",
@@ -92,22 +91,12 @@
       },
       {
         "name": "ESP32",
-        "level": 93,
-        "category": "마이크로컨트롤러"
-      },
-      {
-        "name": "STM32",
-        "level": 87,
+        "level": 95,
         "category": "마이크로컨트롤러"
       },
       {
         "name": "Embedded C/C++",
-        "level": 90,
-        "category": "프로그래밍"
-      },
-      {
-        "name": "PLC Schneider",
-        "level": 85,
+        "level": 95,
         "category": "프로그래밍"
       },
       {
@@ -117,7 +106,7 @@
       },
       {
         "name": "Internet of Things (IoT) Systems",
-        "level": 88,
+        "level": 95,
         "category": "시스템"
       },
       {
@@ -126,13 +115,8 @@
         "category": "하드웨어"
       },
       {
-        "name": "Sensor Integration",
-        "level": 92,
-        "category": "하드웨어"
-      },
-      {
         "name": "AutoDesk Eagle",
-        "level": 95,
+        "level": 90,
         "category": "소프트웨어"
       },
       {
