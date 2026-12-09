@@ -45,6 +45,14 @@
       "items": [
         {
           "year": "2026",
+          "title": "고급 오피스 소프트웨어 교육",
+          "company": "반둥 직업훈련 및 생산성 센터(BBPVP)",
+          "location": "인도네시아 반둥",
+          "description": "정보통신기술(ICT) 분야의 고급 오피스 소프트웨어 교육 과정을 수료했습니다.",
+          "type": "training"
+        },
+        {
+          "year": "2026",
           "title": "산업 현장 실습",
           "company": "PT PLN (Persero) GITET South Bandung",
           "location": "반둥, 인도네시아",

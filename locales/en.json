@@ -45,6 +45,14 @@
       "items": [
         {
           "year": "2026",
+          "title": "Advanced Office Software Training",
+          "company": "Center for Vocational Training and Productivity (BBPVP) Bandung",
+          "location": "Bandung, Indonesia",
+          "description": "Completed an Advanced Office Software Training program in the Information and Communication Technology (ICT) field.",
+          "type": "training"
+        },
+        {
+          "year": "2026",
           "title": "Industrial Internship",
           "company": "PT PLN (Persero) GITET South Bandung",
           "location": "Bandung, Indonesia",

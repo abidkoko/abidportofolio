@@ -5,6 +5,7 @@ import { useRef } from "react"
 import {
   GraduationCap,
   Briefcase,
+  BookOpen,
   MapPin,
   Languages,
   Cpu,
@@ -144,16 +145,17 @@ export function AboutSection() {
                   className="relative pl-14"
                 >
                   {/* DOT */}
-                  <div className="absolute left-0 top-1 w-10 h-10 rounded-full bg-background border border-primary/40 flex items-center justify-center">
-                    {item.type === "education" ? (
-                      <GraduationCap className="w-5 h-5 text-primary" />
-                    ) : (
-                      <Briefcase className="w-5 h-5 text-primary" />
-                    )}
-                  </div>
+                  {item.type === "education" ? (
+                    <GraduationCap className="w-5 h-5 text-primary" />
+                  ) : item.type === "training" ? (
+                    <BookOpen className="w-5 h-5 text-primary" />
+                  ) : (
+                    <Briefcase className="w-5 h-5 text-primary" />
+                  )}
+                </div>
 
-                  {/* CARD */}
-                  <div className="glass rounded-2xl p-6 border border-primary/10 hover:border-primary/30 transition-all duration-300">
+                  {/* CARD */ }
+                < div className = "glass rounded-2xl p-6 border border-primary/10 hover:border-primary/30 transition-all duration-300" >
                     <div className="flex flex-wrap items-center gap-3 mb-3">
                       <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium">
                         {item.year}
@@ -176,13 +178,13 @@ export function AboutSection() {
                       {item.description}
                     </p>
                   </div>
-                </motion.div>
-              ))}
-            </div>
           </motion.div>
-
+              ))}
         </div>
-      </div>
-    </section>
+      </motion.div>
+
+    </div>
+      </div >
+    </section >
   )
 }
