@@ -11,16 +11,11 @@ export function GallerySection() {
   const [selectedImage, setSelectedImage] = useState<string | null>(null)
 
   const galleryImages: string[] = [
-    "/gallery/SKEMATIK PENYIRAM TANAMAN OTOMATIS.png",
     "/gallery/sevensch.png",
     "/gallery/rfidsch.png",
     "/gallery/WRLBS.jpeg",
     "/gallery/full 3d.jpeg",
     "/gallery/rfidbrd.png",
-    "/gallery/LBS.jpeg",
-    "/gallery/IMG_20240531_215143.jpg",
-    "/gallery/LAYOUT PENYIRAM TANAMAN OTOMATIS.png",
-    "/gallery/seven3d.png",
     "/gallery/gatebrdd.jpg",
     "/gallery/car3d.jpg",
   ]

@@ -183,7 +183,7 @@ export function AboutSection() {
                 </motion.div>
               ))}
             </div>
-          </motion.div>pnpm run build
+          </motion.div>
         </div>
       </div >
     </section >
