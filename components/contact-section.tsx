@@ -49,12 +49,6 @@ export function ContactSection() {
       href: "mailto:btlabd52@gmail.com",
     },
     {
-      icon: Phone,
-      label: "WhatsApp",
-      value: "+62 812 2343 2566",
-      href: "https://wa.me/6281223432566",
-    },
-    {
       icon: MapPin,
       label: t.contact.location,
       value: "Bandung, Indonesia",
