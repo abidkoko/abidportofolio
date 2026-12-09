@@ -132,6 +132,7 @@ export function AboutSection() {
             {/* LINE */}
             <div className="absolute left-5 top-16 bottom-0 w-px bg-primary/20" />
 
+
             <div className="space-y-8">
               {t.about.timeline.items.map((item, index) => (
                 <motion.div
@@ -145,17 +146,18 @@ export function AboutSection() {
                   className="relative pl-14"
                 >
                   {/* DOT */}
-                  {item.type === "education" ? (
-                    <GraduationCap className="w-5 h-5 text-primary" />
-                  ) : item.type === "training" ? (
-                    <BookOpen className="w-5 h-5 text-primary" />
-                  ) : (
-                    <Briefcase className="w-5 h-5 text-primary" />
-                  )}
-                </div>
+                  <div className="absolute left-0 top-1 w-10 h-10 rounded-full bg-background border border-primary/40 flex items-center justify-center">
+                    {item.type === "education" ? (
+                      <GraduationCap className="w-5 h-5 text-primary" />
+                    ) : item.type === "training" ? (
+                      <BookOpen className="w-5 h-5 text-primary" />
+                    ) : (
+                      <Briefcase className="w-5 h-5 text-primary" />
+                    )}
+                  </div>
 
-                  {/* CARD */ }
-                < div className = "glass rounded-2xl p-6 border border-primary/10 hover:border-primary/30 transition-all duration-300" >
+                  {/* CARD */}
+                  <div className="glass rounded-2xl p-6 border border-primary/10 hover:border-primary/30 transition-all duration-300">
                     <div className="flex flex-wrap items-center gap-3 mb-3">
                       <span className="px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-medium">
                         {item.year}
@@ -178,12 +180,12 @@ export function AboutSection() {
                       {item.description}
                     </p>
                   </div>
-          </motion.div>
+                </motion.div>
               ))}
-        </div>
-      </motion.div>
+            </div>
+          </motion.div>
 
-    </div>
+        </div>
       </div >
     </section >
   )
