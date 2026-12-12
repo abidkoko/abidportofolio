@@ -251,6 +251,13 @@
     "credentialId": "Credential ID",
     "items": [
       {
+        "title": "Pengoperasian Software Office Tingkat Lanjut",
+        "issuer": "BBPVP Bandung",
+        "date": "2026",
+        "description": "Berhasil menyelesaikan pelatihan vokasi tingkat lanjut selama 160 jam dalam bidang Teknologi Informasi dan Komunikasi, dengan fokus pada pengoperasian software office tingkat lanjut.",
+        "credential": "2.11/4343/LP.00.04/XII/2026"
+      },
+      {
         "title": "A Bridge to the World: Korean Language for Beginners I",
         "issuer": "Universitas Sungkyunkwan (Coursera)",
         "date": "2026",

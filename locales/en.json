@@ -251,6 +251,13 @@
     "credentialId": "Credential ID",
     "items": [
       {
+        "title": "Advanced Office Software Operation",
+        "issuer": "BBPVP Bandung",
+        "date": "2026",
+        "description": "Successfully completed a 160-hour advanced vocational training program in Office Software Operation under the Information and Communication Technology field.",
+        "credential": "2.11/4343/LP.00.04/XII/2026"
+      },
+      {
         "title": "A Bridge to the World: Korean Language for Beginners I",
         "issuer": "Sungkyunkwan University (Coursera)",
         "date": "2026",

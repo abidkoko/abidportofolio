@@ -9,6 +9,10 @@ import { useLanguage } from "@/context/language-context"
 /* ✅ STATIC DATA (IMAGE DI SINI, BUKAN JSON) */
 const certificatesData = [
   {
+    image: "/certificates/20261203050035Surat Keterangan Pengoperasian Software Office Tingkat Lanjut (3) BBPVP Bandung - 28 Oktober s.d 24 November 2026_page-0001.jpg",
+    credential: "2.11/4343/LP.00.04/XII/2026",
+  },
+  {
     image: "/certificates/Coursera EDKBHHIOJ4RM-1.png",
     credential: "NLOK7FMA6S8Z",
   },

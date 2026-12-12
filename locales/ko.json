@@ -250,6 +250,13 @@
     "credentialId": "인증 번호",
     "items": [
       {
+        "title": "고급 사무용 소프트웨어 운영",
+        "issuer": "BBPVP 반둥",
+        "date": "2026",
+        "description": "정보통신기술 분야에서 사무용 소프트웨어 고급 활용 과정을 160시간 동안 성공적으로 이수했습니다.",
+        "credential": "2.11/4343/LP.00.04/XII/2026"
+      },
+      {
         "title": "세계로 가는 다리: 초급 한국어 I",
         "issuer": "성균관대학교 (Coursera)",
         "date": "2026",
