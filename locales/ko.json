@@ -250,6 +250,13 @@
     "credentialId": "인증 번호",
     "items": [
       {
+        "title": "바하사 코리아 인스티투트 라자 세종 1A (2)",
+        "issuer": "온라인 세종학당",
+        "date": "2026",
+        "description": "온라인 세종학당에서 강의형 한국어 과정을 성공적으로 수료했습니다.",
+        "credential": "2026-CCC-CYBER-121671-006"
+      },
+      {
         "title": "고급 사무용 소프트웨어 운영",
         "issuer": "BBPVP 반둥",
         "date": "2026",
