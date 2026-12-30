@@ -9,7 +9,7 @@ import { useLanguage } from "@/context/language-context"
 /* ✅ STATIC DATA (IMAGE DI SINI, BUKAN JSON) */
 const certificatesData = [
   {
-    image: "/certificates/수료증_page-0001.jpg",
+    image: "/certificates/수료증_page-00012.jpg",
     credential: "2026-CCC-CYBER-121671-006",
   },
   {
